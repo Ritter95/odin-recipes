@@ -1,0 +1,1 @@
+This is a project in which I have created a basic barebones recipe site for The Odin Project curriculum.
